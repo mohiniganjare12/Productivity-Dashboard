@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In — Productivity Dashboard</title>
+    <link rel="shortcut icon" href="./fav/android-chrome-512x512.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body class="auth-body">
+    <div id="toast-container" aria-live="polite"></div>
+
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-brand">
+                <i class="ri-dashboard-3-line"></i>
+                <h1>Productivity Dashboard</h1>
+            </div>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Log In</button>
+                <button class="auth-tab" data-tab="register">Register</button>
+            </div>
+
+            <form id="loginForm" class="auth-form active">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" placeholder="you@example.com" required autocomplete="email">
+
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="••••••••" required autocomplete="current-password">
+
+                <button type="submit" class="auth-submit" id="loginSubmit">
+                    <span>Log In</span>
+                </button>
+                <p class="auth-error" id="loginError"></p>
+            </form>
+
+            <form id="registerForm" class="auth-form">
+                <label for="register-name">Name</label>
+                <input type="text" id="register-name" placeholder="Jane Doe" required autocomplete="name">
+
+                <label for="register-email">Email</label>
+                <input type="email" id="register-email" placeholder="you@example.com" required autocomplete="email">
+
+                <label for="register-password">Password</label>
+                <input type="password" id="register-password" placeholder="At least 6 characters" required minlength="6" autocomplete="new-password">
+
+                <button type="submit" class="auth-submit" id="registerSubmit">
+                    <span>Create Account</span>
+                </button>
+                <p class="auth-error" id="registerError"></p>
+            </form>
+
+            <p class="auth-footnote">Your tasks, goals and stats are saved to your account and sync across devices.</p>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>
